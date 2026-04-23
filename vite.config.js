@@ -1,4 +1,16 @@
+
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// hier auch 
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    proxy: {
+      "/entelaka": {
+        target: "",
+        changeOrigin: true,
+        secure: false,
+      },
+    },
+  },
+});

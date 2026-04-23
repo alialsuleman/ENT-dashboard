@@ -15,7 +15,7 @@ const Posts = () => {
   const getPostImageUrl = useCallback((path) => {
     if (!path) return null;
     if (path.startsWith("http")) return path;
-    return `hier`;
+    return ``;
   }, []);
 
   const fetchPosts = useCallback(async () => {
