@@ -833,3 +833,8 @@
 .stat-icon {
   font-size: 20px !important;
 }
+
+.modal-overlay {
+  margin-top: 100px;
+  align-items: start;
+}
