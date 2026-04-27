@@ -106,4 +106,18 @@ export const deleteAdImage = (id) => {
   return api.delete(`/api/ad-images/${id}`);
 };
 
+
+export const getCodeExamples = (language = "") => {
+  const url = language ? `/code-examples/${language}` : "/code-examples";
+  return api.get(url);
+};
+
+export const createCodeExample = (payload) =>
+  api.post("/code-examples", payload);
+
+export const deleteCodeExample = (id) =>
+  api.delete(`/code-examples/${id}`);
+
+
+
 export default api;
