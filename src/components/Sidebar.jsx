@@ -40,6 +40,16 @@ const IconBolt = () => (
     <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
   </svg>
 );
+const IconAd = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <path d="M12 2a10 10 0 0 1 10 10c0 5.5-4.5 10-10 10S2 17.5 2 12 6.5 2 12 2z" />
+    <path d="M8 12h8" />
+    <path d="M12 8v8" />
+    <path d="M15 15l-3-3-3 3" />
+    <path d="M9 9l3 3 3-3" />
+  </svg>
+);
+
 
 const NAV_ITEMS = [
   { to: "/dashboard/users", Icon: IconUsers, label: "Users" },
